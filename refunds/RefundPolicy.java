@@ -1,0 +1,5 @@
+package refunds;
+
+public interface RefundPolicy {
+    double calculateRefund(double amountPaid);
+}
