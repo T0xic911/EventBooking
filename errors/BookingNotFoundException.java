@@ -1,7 +1,7 @@
 package errors;
 
 public class BookingNotFoundException extends RuntimeException {
-    public BookingNotFoundException(String name) {
-        super(name);
+    public BookingNotFoundException(String message) {
+        super(message);
     }
 }
